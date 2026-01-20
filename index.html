@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сапёр</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>💣 Сапёр</h1>
+        
+        <div class="controls">
+            <div class="difficulty">
+                <label for="difficulty">Сложность:</label>
+                <select id="difficulty">
+                    <option value="easy">Лёгкий (9x9, 10 мин)</option>
+                    <option value="medium" selected>Средний (16x16, 40 мин)</option>
+                    <option value="hard">Сложный (30x16, 99 мин)</option>
+                </select>
+            </div>
+            <button id="newGame">Новая игра</button>
+        </div>
+        
+        <div class="game-info">
+            <div class="info-item">
+                <span class="label">💣 Мины:</span>
+                <span id="mineCount">40</span>
+            </div>
+            <div class="info-item">
+                <span class="label">🚩 Флаги:</span>
+                <span id="flagCount">0</span>
+            </div>
+            <div class="info-item">
+                <span class="label">⏱️ Время:</span>
+                <span id="timer">0</span>
+            </div>
+        </div>
+        
+        <div id="gameStatus" class="game-status"></div>
+        
+        <div id="board" class="board"></div>
+        
+        <div class="instructions">
+            <h3>Как играть:</h3>
+            <ul>
+                <li><strong>Левый клик</strong> - открыть клетку</li>
+                <li><strong>Правый клик</strong> - поставить/убрать флаг</li>
+                <li>Цифры показывают количество мин в соседних клетках</li>
+                <li>Отметьте все мины флагами и откройте все безопасные клетки, чтобы победить!</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
